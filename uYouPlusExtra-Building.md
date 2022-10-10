@@ -1,5 +1,3 @@
-# This is an improved version of qnblackcat’s uYouPlus “Building” Wiki!
-
 # Method 1: Github action
 # Requirement:
 
