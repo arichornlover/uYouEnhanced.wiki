@@ -9,6 +9,7 @@ I will tell you on how I usually do it to help out the uYou+ Users out there!
 | 18.18.2 | https://dl.dropboxusercontent.com/s/u5jh04qfv0hkvxu/YouTube%20v18.18.2.ipa?dl=0 |
 | 18.14.1 | https://dl.dropboxusercontent.com/s/vtcicw0fhu2bhkq/YouTube%20v18.14.1.ipa?dl=0 |
 | 18.08.1 | https://www.dropbox.com/scl/fi/3uvwizsxv28nqblu7yuf1/YouTube-v18.08.1.ipa?rlkey=l87prk3n7i60c2s38o1v8o6y1&dl=1 |
+uYou 3.0 is only compatible with **18.06.6** all the way up to **18.18.2**
 
 **2.** but hold on. In order to build it using Actions you will need to `Fork` this Repository. and then once you do that go into the `Repository Settings` at the right of your Forked Repository and after go to the `Actions` Settings and go to General —> `Actions > General` and then scroll down and you’ll see `Workflow Permissions` and check if `Read and Write permissions` is enabled. Once it’s enabled then you’ll be able to build the uYou+ tweak!
 
