@@ -1,6 +1,6 @@
 Want to build your own uYouPlus ipa?
 
-I will tell you on I do it for all the uYou+ Users out there!
+I will tell you on how I usually do it to help out the uYou+ Users out there!
 
 ## Building with Github Actions
 **1.** In order to build the ipa the faster way you must obtain a YouTube ipa. But I’ll help you for the purpose of building the app. and also here’s the selected ipas for the app building.
