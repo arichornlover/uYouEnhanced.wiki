@@ -1,1 +1,1 @@
-Welcome to the uYouPlusExtra wiki!
+Welcome to the uYouEnhanced wiki!
