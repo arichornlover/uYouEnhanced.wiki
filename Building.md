@@ -3,11 +3,7 @@ Want to build your own uYouEnhanced ipa?
 I will tell you how I usually do it to help out the uYou+ users out there!
 
 ## Building with Github Actions
-**1.** In order to build the IPA faster, you must obtain a YouTube IPA. But I'll help you for the purpose of building the app. Also, here are the selected IPAs for the app building.
-| App IPA Version Number | App IPA URL |
-| ---------------------- | ----------- |
-| v19.05.3 | https://www.dropbox.com/scl/fi/ey4w19oamxzmy5pdd4am7/YouTube-v19.05.3.ipa?rlkey=1wgpyzwvacuegyedt7kyu78pj&dl=1 |
-| v18.08.1 | https://www.dropbox.com/scl/fi/3uvwizsxv28nqblu7yuf1/YouTube-v18.08.1.ipa?rlkey=l87prk3n7i60c2s38o1v8o6y1&dl=1 |
+**1.** In order to build the IPA faster, you must obtain a YouTube IPA. But I'll cannot help you with this because I can’t host any of these IPAs. It’s best you obtain one yourself.
 
 **2.** But hold on. In order to build it using Actions, you will need to **fork** this repository. Once you have done that, go to the **Repository Settings** on the right side of your forked repository. Then, navigate to the **Actions** settings and go to **Actions > General**. Scroll down and you'll see **Workflow Permissions**. Check if **Read and Write permissions** are enabled. Once it's enabled, you'll be able to build the uYou+ tweak!
 
