@@ -9,4 +9,8 @@ To build your own uYouEnhanced IPA, follow these steps:
 
 4. **(OPTIONAL)** For adding Custom Submodules, go to update-submodules.txt that’s located in the `Sources` folder of this repository, then get the code for adding submodules, add it to update-submodules.yml, modify it with the code you copied, and then you have to add the submodule’s name on a new .Dylib in the Makefile.
 
+## Respect Intellectual Property - **(IMPORTANT)**
+
+(IMPORTANT) Publishing or sharing the IPAs, including those generated as artifacts after the tweak is built in step 3, is strictly prohibited. This is to protect the intellectual property rights of Google and avoid potential copyright infringement issues or DMCA’s in the future. The uYouEnhanced IPA should only be used for personal purposes or uses only and not distributed publicly. Thank you for understanding and hope anyone sees this comply with this.
+
 Hope this helps with building your uYouEnhanced IPA!
