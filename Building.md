@@ -5,6 +5,9 @@ To build your own uYouEnhanced IPA, follow these steps:
 
 2. Fork this repository, go to Repository Settings > Actions, enable Read and Write permissions, and go to Actions that can be seen in your forked uYouEnhanced repository. Click on `Build and Release uYouEnhanced`, and then add direct download link of your decrypted YouTube IPA in the text box of `The direct URL to the decrypted YouTube ipa ` and then after that you should now trigger `Run Workflow` and it will start compiling uYouEnhanced onto the ipa.
 
+**Error Code 9:** this error most likely means that the ipa failed/refused to download when building uYouEnhanced like for example this site `drive.google.com` will most likely give you that error.
+**How to fix:** I recommend using a different site to store IPA files in, for example. `Dropbox`, `Archive` & etc. they actually download the IPAs better compared to Google Drive.
+
 3. After it’s done compiling you should be able to find your built uYouEnhanced IPA, please remember to remove it or keep it as a draft in your repository to comply with the DMCA. Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
 
 4. **(OPTIONAL)** For adding Custom Submodules, go to update-submodules.txt that’s located in the `Sources` folder of this repository, then get the code for adding submodules, add it to update-submodules.yml, modify it with the code you copied, and then you have to add the submodule’s name on a new .Dylib in the Makefile.
