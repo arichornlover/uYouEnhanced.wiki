@@ -5,8 +5,6 @@ To build your own uYouEnhanced IPA, follow these steps:
 
 2. Fork this repository, go to Repository Settings > Actions, enable Read and Write permissions, and go to Actions that can be seen in your forked uYouEnhanced repository. Click on `Build and Release uYouEnhanced`, and then add direct download link of your decrypted YouTube IPA in the text box of `The direct URL to the decrypted YouTube ipa ` and then after that you should now trigger `Run Workflow` and it will start compiling uYouEnhanced onto the ipa.
 
-3. After it’s done compiling you should be able to find your built uYouEnhanced IPA in the Releases tab or found in your compiled workflow that has the Artifacts in the Actions tab.
-
 3. After it’s done compiling you should be able to find your built uYouEnhanced IPA, please remember to remove it or keep it as a draft in your repository to comply with the DMCA. Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
 
 4. **(OPTIONAL)** For adding Custom Submodules, go to update-submodules.txt that’s located in the `Sources` folder of this repository, then get the code for adding submodules, add it to update-submodules.yml, modify it with the code you copied, and then you have to add the submodule’s name on a new .Dylib in the Makefile.
