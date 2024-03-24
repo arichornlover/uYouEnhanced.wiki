@@ -10,6 +10,8 @@ To build your own uYouEnhanced IPA, follow these steps:
 
 3. After it’s done compiling you should be able to find your built uYouEnhanced IPA, please remember to remove it or keep it as a draft in your repository to comply with the DMCA. Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
 
+If you plan on creating another ipa, please redo the following steps above. Please don’t `Rerun` any actions. It will most likely be the **EXACT SAME** ipa file which won’t contain nothing new if you thought it would include the new commits/changes.
+
 4. **(OPTIONAL)** For adding Custom Submodules, go to update-submodules.txt that’s located in the `Sources` folder of this repository, then get the code for adding submodules, add it to update-submodules.yml, modify it with the code you copied, and then you have to add the submodule’s name on a new .Dylib in the Makefile.
 
 ## Respect Intellectual Property - **(IMPORTANT)**
