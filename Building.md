@@ -1,14 +1,14 @@
 ## Building with Github Actions
 To build your own uYouEnhanced IPA, follow these steps:
 
-1. Find a YouTube IPA on your own, as I cannot provide it due to the following https://enterprise.githubsupport.com/attachments/token/1u4kyYJnjA8HZTPMXOGBhRk4Q/?name=2024-03-06-google.rtf
+1. Find a Decrypted YouTube IPA on your own, as I cannot provide it due to the following dmca from Google. https://enterprise.githubsupport.com/attachments/token/1u4kyYJnjA8HZTPMXOGBhRk4Q/?name=2024-03-06-google.rtf
 
 2. Fork this repository, go to Repository Settings > Actions, enable Read and Write permissions, and go to Actions that can be seen in your forked uYouEnhanced repository. Click on `Build and Release uYouEnhanced`, and then add direct download link of your decrypted YouTube IPA in the text box of `The direct URL to the decrypted YouTube ipa ` and then after that you should now trigger `Run Workflow` and it will start compiling uYouEnhanced onto the ipa.
 
-**Error Code 9:** this error most likely means that the ipa failed/refused to download when building uYouEnhanced like for example this site `drive.google.com` will most likely give you that error.
+**Error Code 9:** this error most likely means that the ipa failed/refused to download when building **uYouEnhanced** like for example this site `drive.google.com` will most likely give you that error.
 **How to fix:** I recommend using a different site to store IPA files in, for example. `Dropbox`, `Archive` & etc. they actually download the IPAs better compared to Google Drive.
 
-3. After it’s done compiling you should be able to find your built uYouEnhanced IPA, please remember to remove it or keep it as a draft in your repository to comply with the DMCA. Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
+3. After it’s done compiling you should be able to find your built uYouEnhanced IPA as a draft in **github.com/YOUR_USERNAME/uYouEnhanced/Releases**, please remember to remove it later on or keep it as a draft in your repository to comply with the DMCA from Google. Also, Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
 
 If you plan on creating another ipa, please redo the following steps above. Please don’t `Rerun` any actions. It will most likely be the **EXACT SAME** ipa file which won’t contain nothing new if you thought it would include the new commits/changes.
 
