@@ -5,12 +5,12 @@ To build your own uYouEnhanced IPA, follow these steps:
 
 2. Fork this repository, go to Repository Settings > Actions, enable Read and Write permissions, and go to Actions that can be seen in your forked uYouEnhanced repository. Click on `Build and Release uYouEnhanced`, and then add direct download link of your decrypted YouTube IPA in the text box of `The direct URL to the decrypted YouTube ipa ` and then after that you should now trigger `Run Workflow` and it will start compiling uYouEnhanced onto the ipa.
 
-**Error Code 9:** this error most likely means that the ipa failed/refused to download when building **uYouEnhanced** like for example this site `drive.google.com` will most likely give you that error.
-**How to fix:** I recommend using a different site to store IPA files in, for example. `Dropbox`, `Archive` & etc. they actually download the IPAs better compared to Google Drive.
+**Error Code 9:** this error most likely means that the ipa failed/refused to download when building **uYouEnhanced** like for example the site `drive.google.com` will most likely give you that error.
+**How to fix:** It is recommended to use a different site to store IPA file in. For example: [Litterbox](https://litterbox.catbox.moe/) (Recommended for auto-delete), `Dropbox`, `Archive` & etc. These are able to download the IPA.
 
-3. After it’s done compiling you should be able to find your built uYouEnhanced IPA as a draft in **github.com/YOUR_USERNAME/uYouEnhanced/Releases**, please remember to remove it later on or keep it as a draft in your repository to comply with the DMCA from Google. Also, Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
+3. After it’s done compiling you should be able to find your built uYouEnhanced IPA in the Actions tab. Please remember to delete the build later on or to make your repository private to comply with the DMCA from Google. Also, Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
 
-If you plan on creating another ipa, please redo the following steps above. Please don’t `Rerun` any actions. It will most likely be the **EXACT SAME** ipa file which won’t contain nothing new if you thought it would include the new commits/changes.
+If you would like to update in the future, please redo the following steps above. Do not use `Rerun` to run the action. It will recreate the **EXACT SAME** ipa file which won’t contain any of the new additions since the last time it was run.
 
 4. **(OPTIONAL)** For adding Custom Submodules, go to update-submodules.txt that’s located in the `Sources` folder of this repository, then get the code for adding submodules, add it to update-submodules.yml, modify it with the code you copied, and then you have to add the submodule’s name on a new .Dylib in the Makefile.
 
