@@ -8,9 +8,13 @@ To build your own uYouEnhanced IPA, follow these steps:
 **Error Code 9:** this error most likely means that the ipa failed/refused to download when building **uYouEnhanced** like for example the site `drive.google.com` will most likely give you that error.
 **How to fix:** It is recommended to use a different site to store IPA file in. For example: [Litterbox](https://litterbox.catbox.moe/) (Recommended for auto-delete), `Dropbox`, `Archive` & etc. These are able to download the IPA.
 
-3. After it’s done compiling you should be able to find your built uYouEnhanced IPA in the Actions tab. Please remember to delete the build later on or to make your repository private to comply with the DMCA from Google. Also, Sharing the IPA publicly is prohibited and may result in your forked repository into being deactivated.
+3. After it’s done compiling you should be able to find your built uYouEnhanced IPA in the Actions tab.
+**Please know that you need to delete the build that contains an IPA later on or just make your forked repository private as a way to comply with the DMCA from Google. Also, Sharing the IPA publicly is prohibited (including artifacts) and may result in your forked repository into being deactivated.**
 
+<details>
+<summary>About re-compiling IPA</summary>
 If you would like to update in the future, please redo the following steps above. Do not use `Rerun` to run the action. It will recreate the **EXACT SAME** ipa file which won’t contain any of the new additions since the last time it was run.
+</details>
 
 4. **(OPTIONAL)** For adding Custom Submodules, go to update-submodules.txt that’s located in the `Sources` folder of this repository, then get the code for adding submodules, add it to update-submodules.yml, modify it with the code you copied, and then you have to add the submodule’s name on a new .Dylib in the Makefile.
 
