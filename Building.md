@@ -1,7 +1,7 @@
 ## Building with Github Actions
 To build your own uYouEnhanced IPA, follow these steps:
 
-1. Find a Decrypted YouTube IPA on your own, as I cannot provide it due to the following dmca from Google. https://enterprise.githubsupport.com/attachments/token/1u4kyYJnjA8HZTPMXOGBhRk4Q/?name=2024-03-06-google.rtf
+1. Find or Create a Decrypted YouTube IPA on your own, as I cannot provide it due to the following dmca from Google. https://enterprise.githubsupport.com/attachments/token/1u4kyYJnjA8HZTPMXOGBhRk4Q/?name=2024-03-06-google.rtf
 
 2. Fork this repository, go to Repository Settings > Actions, enable Read and Write permissions, and go to Actions that can be seen in your forked uYouEnhanced repository. Click on `Build and Release uYouEnhanced`, and then add direct download link of your decrypted YouTube IPA in the text box of `The direct URL to the decrypted YouTube ipa ` and then after that you should now trigger `Run Workflow` and it will start compiling uYouEnhanced onto the ipa.
 
