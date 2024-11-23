@@ -6,7 +6,7 @@ To build your own uYouEnhanced IPA, follow these steps:
 2. Fork this repository, go to Repository Settings > Actions, enable Read and Write permissions, and go to Actions that can be seen in your forked uYouEnhanced repository. Click on `Build and Release uYouEnhanced`, and then add direct download link of your decrypted YouTube IPA in the text box of `The direct URL to the decrypted YouTube ipa ` and then after that you should now trigger `Run Workflow` and it will start compiling uYouEnhanced onto the ipa.
 
 **Error Code 9:** this error most likely means that the ipa failed/refused to download when building **uYouEnhanced** like for example the site `drive.google.com` will most likely give you that error.
-**How to fix:** It is recommended to use a different site to store IPA file in. For example: [Litterbox](https://litterbox.catbox.moe/) (Recommended for auto-delete), `Dropbox`, `Archive` & etc. These are able to download the IPA.
+**How to fix:** It is recommended to use a different site to store IPA file in. For example: [Litterbox](https://litterbox.catbox.moe/), `Dropbox`, `Archive` & etc. These are able to download the IPA.
 
 3. After it’s done compiling you should be able to find your built uYouEnhanced IPA in the Actions tab.
 **Please know that you need to delete the build that contains an IPA later on or just make your forked repository private as a way to comply with the DMCA from Google. Also, Sharing the IPA publicly is prohibited (including artifacts) and may result in your forked repository into being deactivated.**
