@@ -13,6 +13,7 @@ To build your own uYouEnhanced IPA, follow these steps:
 
 <details>
 <summary>About re-compiling IPA</summary>
+
 If you would like to update in the future, please redo the following steps above. Do not use `Rerun` to run the action. It will recreate the **EXACT SAME** ipa file which won’t contain any of the new additions since the last time it was run.
 </details>
 
